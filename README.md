@@ -31,6 +31,12 @@ technologies, Mobile App Development, Cybersecurity, AI/ML, and DevOps.
     <td style="border: none; padding-right: 18px;">
       <a href="https://www.linkedin.com/in/isuru-adikaram-65a261323" target="_blank"><img src="https://raw.githubusercontent.com/IsuruAdikaram8U/skill-icons/main/icons/LinkedIn.svg" width="48" alt="LinkedIn"></a>
     </td>
+    <td style="border: none; padding-right: 18px;">
+      <a href="https://facebook.com/profile.php?id=100090352771007" target="_blank"><img src="https://cdn.simpleicons.org/facebook" width="48" alt="Facebook"></a>
+    </td>
+    <td style="border: none; padding-right: 18px;">
+      <a href="https://wa.me/94711554096" target="_blank"><img src="https://cdn.simpleicons.org/whatsapp" width="48" alt="WhatsApp"></a>
+    </td>
     <td style="border: none;">
       <a href="mailto:isadikaram2915@gmail.com" target="_blank"><img src="https://cdn.simpleicons.org/gmail" width="48" alt="Gmail"></a>
     </td>

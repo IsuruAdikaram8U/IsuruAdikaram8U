@@ -12,7 +12,7 @@
 
 ## 👋 About Me
 
-Hi, I'm **Isuru Adikaram** - an Information Technology undergraduate at the University of Moratuwa, Faculty of IT.
+Hi, I'm **Isuru Adikaram** - an Information Technology undergraduate at the University of Moratuwa, Faculty of Information Technology.
 I design and build scalable full-stack web and mobile applications, and I'm always exploring Cloud
 technologies, Mobile App Development, Cybersecurity, AI/ML, and DevOps.
 

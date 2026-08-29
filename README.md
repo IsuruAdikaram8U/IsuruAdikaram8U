@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=IT+Undergraduate;Full-Stack+Developer;Always+Learning+New+Things" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=700&color=00D4FF&center=true&vCenter=true&width=600&lines=IT+Undergraduate;Full-Stack+Developer;Always+Learning+New+Things;Open+for+Collaboration+%26+Projects" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
 
 ## 👋 About Me
 
-Hi, I'm **Isuru Adikaram** - an Information Technology undergraduate at the University of Moratuwa.
+Hi, I'm **Isuru Adikaram** - an Information Technology undergraduate at the University of Moratuwa, Faculty of IT.
 I design and build scalable full-stack web and mobile applications, and I'm always exploring Cloud
 technologies, Mobile App Development, Cybersecurity, AI/ML, and DevOps.
 
@@ -130,3 +130,9 @@ technologies, Mobile App Development, Cybersecurity, AI/ML, and DevOps.
 - **ChessWiz** - Smart automated chess board synced with a web app (ESP32, Arduino, React, Node.js, Socket.io, Stockfish AI)
 - **AgroSense AI** - Agricultural decision-support platform (Spring Boot, React, MySQL, OpenWeatherMap API)
 - **AutoClaim** - Motor insurance claim & garage bidding marketplace (Node.js, Express, PostGIS, Socket.io, AWS S3, Google Maps API)
+
+---
+
+<p align="center">
+  <b>&lt;/ Thanks for visiting! Let's build something amazing together &gt;</b>
+</p>

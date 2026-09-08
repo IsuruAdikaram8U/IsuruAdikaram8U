@@ -87,9 +87,9 @@ technologies, Mobile App Development, Cybersecurity, AI/ML, and DevOps.
 <table border="0" style="border: none;">
   <tr style="border: none;">
     <td style="border: none; padding-right: 14px;"><img src="https://raw.githubusercontent.com/IsuruAdikaram8U/skill-icons/main/icons/Spring-Light.svg" width="48" alt="Spring Boot"></td>
+    <td style="border: none;"><img src="https://raw.githubusercontent.com/IsuruAdikaram8U/skill-icons/main/icons/Django.svg" width="48" alt="Django"></td>
     <td style="border: none; padding-right: 14px;"><img src="https://raw.githubusercontent.com/IsuruAdikaram8U/skill-icons/main/icons/NodeJS-Light.svg" width="48" alt="Node.js"></td>
     <td style="border: none; padding-right: 14px;"><img src="https://raw.githubusercontent.com/IsuruAdikaram8U/skill-icons/main/icons/ExpressJS-Light.svg" width="48" alt="Express.js"></td>
-    <td style="border: none;"><img src="https://raw.githubusercontent.com/IsuruAdikaram8U/skill-icons/main/icons/Django.svg" width="48" alt="Django"></td>
   </tr>
 </table>
 

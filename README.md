@@ -16,13 +16,13 @@
 
 ## 👋 About Me
 
-Hi, I'm **Isuru Adikaram** — a 3rd-year Information Technology undergraduate at the **University of Moratuwa** (CGPA: **3.77/4.00**, **2× Dean's List**), focused on **Backend & Full-Stack Software Engineering**.
+Hi, I'm **Isuru Adikaram** - a 3rd-year Information Technology undergraduate at the **University of Moratuwa** (CGPA: **3.77/4.00**, **2× Dean's List**), focused on **Backend & Full-Stack Software Engineering**.
 I enjoy solving complex problems and building reliable, scalable backend architectures and clean end-to-end web applications.
 
 - 🌐 Portfolio: **[isuru-adikaram.vercel.app](https://isuru-adikaram.vercel.app)**
 - 🎓 3rd-year B.Sc. (Hons) IT Undergraduate at University of Moratuwa (Semester 5)
 - 🏆 **Champion** at **CodeSplash'26** · 2× Hackathon Finalist · 2× Semi-Finalist · Team Lead in 3
-- 🔭 Currently building **Lectra** — Smart Academic Timetable & Exam Scheduling Platform
+- 🔭 Currently building **Lectra** - Smart Academic Timetable & Exam Scheduling Platform
 - 🧠 Strong foundation in **Data Structures & Algorithms**, **OOP**, and **Backend Architecture**
 - 💬 Ask me about **Java, Spring Boot, React, Next.js, Django REST, or System Design**
 - ⚡ Fun Fact: Code status: All bugs fixed. Neck status: Irreparable.
@@ -138,18 +138,14 @@ I enjoy solving complex problems and building reliable, scalable backend archite
 
 ## 🚀 Featured Projects
 
-- **ServeSync** ([Live](https://cravehouse.netlify.app/) · [Frontend](https://github.com/Byte-knight-team/BK_SP_Frontend) · [Backend](https://github.com/Byte-knight-team/BK_SP_Backend)) — Multi-branch restaurant management platform (Java, Spring Boot, React, MySQL, Redis, WebSocket, AWS S3, Stripe, Docker)
-- **TrustLens LK** ([Live](https://trustlenslk.vercel.app/) · [Repo](https://github.com/TRUST-LENS-LK/byte-knights-codesplash)) — 🏆 *CodeSplash'26 Champion* · Scam decision-support & threat intelligence platform (TypeScript, React, Node.js, PostgreSQL, Gemini AI, Playwright, Tesseract OCR)
-- **Lectra** ([Repo](https://github.com/IsuruAdikaram8U/lectra)) — *Ongoing* · Smart academic timetable & exam scheduling platform (Django REST Framework, PostgreSQL, Next.js, React Native, Redis, Gemini RAG, Docker)
-- **SwiftDrop** ([Repo](https://github.com/Nyxora10/nyxora-swiftdrop)) — Enterprise parcel delivery & courier microservices platform (Java 21, Spring Boot, Spring Cloud Gateway, PostgreSQL, JWT, Docker, CI/CD)
-- **QuizArena** ([Repo](https://github.com/quizarena-networking-team/QuizArena)) — Multi-protocol real-time multiplayer quiz & classroom platform (Java 21, JavaFX, NIO TCP, TLS 1.3, UDP Multicast, MySQL)
-- **ChessWiz** ([Repo](https://github.com/Team-ZEUS-ChessWiz/ChessWiz)) — Automated self-moving physical chess board synced with a web app (ESP32, Arduino, Embedded C++, React, Node.js, Socket.io, Stockfish AI)
-- **AgroSense** ([Live](https://agrosense-web.netlify.app/) · [Frontend](https://github.com/Fourth-X-Born/agro-sense-frontend) · [Backend](https://github.com/Fourth-X-Born/agro-sense-backend)) — *Devthon 3.0 Semi-Finalist* · Weather-driven agricultural decision-support platform (Spring Boot, React, MySQL, OpenWeatherMap, Cloudinary)
-- **AutoClaim** *(Planned Future Project)* — Motor insurance claim & geo-targeted garage bidding marketplace (Node.js, React, Flutter, PostgreSQL + PostGIS, Socket.io, AWS S3, Stripe)
-
-<p align="center">
-  <a href="https://isuru-adikaram.vercel.app"><b>Explore full portfolio with UI previews, competitions &amp; certifications →</b></a>
-</p>
+- **ServeSync** ([Live](https://cravehouse.netlify.app/) · [Frontend](https://github.com/Byte-knight-team/BK_SP_Frontend) · [Backend](https://github.com/Byte-knight-team/BK_SP_Backend)) - Multi-branch restaurant management platform (Java, Spring Boot, React, MySQL, Redis, WebSocket, AWS S3, Stripe, Docker)
+- **TrustLens LK** ([Live](https://trustlenslk.vercel.app/) · [Repo](https://github.com/TRUST-LENS-LK/byte-knights-codesplash)) - 🏆 *CodeSplash'26 Champion* · Scam decision-support & threat intelligence platform (TypeScript, React, Node.js, PostgreSQL, Gemini AI, Playwright, Tesseract OCR)
+- **Lectra** ([Repo](https://github.com/IsuruAdikaram8U/lectra)) - *Ongoing* · Smart academic timetable & exam scheduling platform (Django REST Framework, PostgreSQL, Next.js, React Native, Redis, Gemini RAG, Docker)
+- **SwiftDrop** ([Repo](https://github.com/Nyxora10/nyxora-swiftdrop)) - Enterprise parcel delivery & courier microservices platform (Java 21, Spring Boot, Spring Cloud Gateway, PostgreSQL, JWT, Docker, CI/CD)
+- **QuizArena** ([Repo](https://github.com/quizarena-networking-team/QuizArena)) - Multi-protocol real-time multiplayer quiz & classroom platform (Java 21, JavaFX, NIO TCP, TLS 1.3, UDP Multicast, MySQL)
+- **ChessWiz** ([Repo](https://github.com/Team-ZEUS-ChessWiz/ChessWiz)) - Automated self-moving physical chess board synced with a web app (ESP32, Arduino, Embedded C++, React, Node.js, Socket.io, Stockfish AI)
+- **AgroSense** ([Live](https://agrosense-web.netlify.app/) · [Frontend](https://github.com/Fourth-X-Born/agro-sense-frontend) · [Backend](https://github.com/Fourth-X-Born/agro-sense-backend)) - *Devthon 3.0 Semi-Finalist* · Weather-driven agricultural decision-support platform (Spring Boot, React, MySQL, OpenWeatherMap, Cloudinary)
+- **AutoClaim** *(Planned Future Project)* - Motor insurance claim & geo-targeted garage bidding marketplace (Node.js, React, Flutter, PostgreSQL + PostGIS, Socket.io, AWS S3, Stripe)
 
 ---
 
